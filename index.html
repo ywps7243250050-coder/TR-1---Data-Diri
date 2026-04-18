@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Profil Saya</title>
+
+    <!-- FONT -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            background: linear-gradient(to right, #667eea, #764ba2);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        .container {
+            background: white;
+            padding: 30px;
+            border-radius: 20px;
+            width: 90%;
+            max-width: 800px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+            text-align: center;
+            animation: fadeIn 1s ease-in-out;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px);}
+            to { opacity: 1; transform: translateY(0);}
+        }
+
+        h1 {
+            color: #333;
+            margin-bottom: 15px;
+        }
+
+        h2 {
+            margin-top: 25px;
+            margin-bottom: 10px;
+            color: #555;
+        }
+
+        img {
+            width: 150px;
+            border-radius: 50%;
+            margin: 15px 0;
+            border: 4px solid #764ba2;
+        }
+
+        p {
+            color: #666;
+            line-height: 1.7;
+            margin-bottom: 10px;
+        }
+
+        /* HOBI */
+        ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        ul li {
+            background: #f2f2f2;
+            margin: 5px auto;
+            padding: 8px;
+            border-radius: 8px;
+            width: 60%;
+        }
+
+        /* TABEL */
+        table {
+            width: 100%;
+            margin-top: 15px;
+            border-collapse: collapse;
+            border-radius: 10px;
+            overflow: hidden;
+        }
+
+        th {
+            background: #764ba2;
+            color: white;
+        }
+
+        th, td {
+            padding: 12px;
+            text-align: center;
+        }
+
+        tr:nth-child(even) {
+            background: #f2f2f2;
+        }
+
+        tr:hover {
+            background: #ddd;
+            transition: 0.3s;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>🌸 Profil Saya 🌸</h1>
+
+    <!-- FOTO -->
+    <img src="foto.png" alt="Foto Saya">
+
+    <!-- TENTANG -->
+    <h2>Tentang Saya</h2>
+    <p>
+        Nama saya <b>Yovanka Widiya Putri</b> dengan NIM <b>7243250050</b>. 
+        Saya merupakan mahasiswi jurusan Bisnis Digital di Universitas Negeri Medan.
+    </p>
+
+    <p>
+        Saya memilih jurusan ini karena memiliki ketertarikan dalam bidang bisnis dan teknologi. 
+        Di era digital saat ini, hampir semua aktivitas sudah berbasis teknologi, sehingga saya 
+        berharap dapat lebih mudah beradaptasi dan memiliki peluang kerja yang lebih luas di masa depan.
+    </p>
+
+    <!-- HOBI -->
+    <h2>🎵 Hobi</h2>
+    <ul>
+        <li>Mendengarkan musik</li>
+        <li>Menonton film</li>
+        <li>Main gitar</li>
+        <li>Bernyanyi</li>
+    </ul>
+
+    <!-- TABEL -->
+    <h2>📚 Mata Kuliah Semester 4</h2>
+    <table>
+        <tr>
+            <th>No</th>
+            <th>Mata Kuliah</th>
+        </tr>
+        <tr>
+            <td>1</td>
+            <td>Pendidikan Agama Kristen</td>
+        </tr>
+        <tr>
+            <td>2</td>
+            <td>Ilmu Alamiah Dasar</td>
+        </tr>
+        <tr>
+            <td>3</td>
+            <td>Studi Kelayakan Bisnis</td>
+        </tr>
+        <tr>
+            <td>4</td>
+            <td>Manajemen Pendanaan & Permodalan</td>
+        </tr>
+        <tr>
+            <td>5</td>
+            <td>Cloud & Sistem Keamanan</td>
+        </tr>
+        <tr>
+            <td>6</td>
+            <td>Akuntansi Non Akuntan</td>
+        </tr>
+        <tr>
+            <td>7</td>
+            <td>Pengembangan Aplikasi Web & Mobile</td>
+        </tr>
+    </table>
+
+</div>
+
+</body>
+</html>
